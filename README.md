@@ -9,7 +9,7 @@
 
 Proof of concept for dancing agents in an agent-based model.
 
-🎵 Music: [Tchakabum](https://pt.wikipedia.org/wiki/Tchakabum) - [Onda Onda (Olha a Onda)](https://youtu.be/eKpGe41hVjk?si=WBrt6HWIBa60E4wu)
+🎵 Music: [Tchakabum](https://pt.wikipedia.org/wiki/Tchakabum) - [Onda Onda (Olha a Onda)](https://youtu.be/eKpGe41hVjk?si=WBrt6HWIBa60E4wu).
 
 Made with [Claude](https://claude.ai/).
 
